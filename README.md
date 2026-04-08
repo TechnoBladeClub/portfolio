@@ -10,8 +10,8 @@ A collaborative showcase where developers, designers, and builders add their own
 /
 ├── README.md          ← You are here
 ├── index.html         ← Main landing page (lists all contributors)
-├── souhaib/
-│   └── index.html     ← Souhaib's portfolio (example)
+├── your-name/
+│   └── index.html     ← your-name's portfolio (example)
 ├── your-name/
 │   └── index.html     ← Your portfolio goes here
 └── ...
@@ -108,7 +108,7 @@ Your portfolio page is entirely yours — express yourself freely. That said, ke
 - **Respectful** — no offensive or harmful content
 - **Performant** — avoid loading huge unoptimized assets
 
-There's no template to follow. Look at the `souhaib/` folder for inspiration.
+There's no template to follow. Look at the `your-name/` folder for inspiration.
 
 ---
 
